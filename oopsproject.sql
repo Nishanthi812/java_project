@@ -4,8 +4,9 @@ USE mentor_mentee_db;
 
 CREATE TABLE mentors (
     mentor_id INT AUTO_INCREMENT PRIMARY KEY,
-    name VARCHAR(100),
+    name VARCHAR(150),
     expertise VARCHAR(100)
+    
 );
 
 CREATE TABLE mentees (

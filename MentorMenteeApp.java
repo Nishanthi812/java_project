@@ -48,7 +48,7 @@ public class MentorMenteeApp extends JFrame {
         try {
             conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/mentor_mentee_db", "root", "nishanthi_81220");
         } catch (Exception e) {
-            JOptionPane.showMessageDialog(this, "DB Connection Failed: " + e.getMessage());
+            JOptionPane.showMessageDialog(this, "DB Connection " + e.getMessage());
         }
     }
 
